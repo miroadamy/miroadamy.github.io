@@ -7,7 +7,47 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Miro Adamy</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://miroadamy.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 14:40:00 +0100</lastBuildDate><atom:link href="https://miroadamy.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Ai</title>
+      <link>https://miroadamy.com/tags/ai/</link>
+      <pubDate>Fri, 18 Dec 2026 14:40:00 +0100</pubDate>
+      
+      <guid>https://miroadamy.com/tags/ai/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Translation</title>
+      <link>https://miroadamy.com/tags/translation/</link>
+      <pubDate>Fri, 18 Dec 2026 14:40:00 +0100</pubDate>
+      
+      <guid>https://miroadamy.com/tags/translation/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Wikimedia</title>
+      <link>https://miroadamy.com/tags/wikimedia/</link>
+      <pubDate>Fri, 18 Dec 2026 14:40:00 +0100</pubDate>
+      
+      <guid>https://miroadamy.com/tags/wikimedia/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Wikipedia</title>
+      <link>https://miroadamy.com/tags/wikipedia/</link>
+      <pubDate>Fri, 18 Dec 2026 14:40:00 +0100</pubDate>
+      
+      <guid>https://miroadamy.com/tags/wikipedia/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>Life</title>
@@ -110,31 +150,11 @@
     </item>
     
     <item>
-      <title>Ai</title>
-      <link>https://miroadamy.com/tags/ai/</link>
-      <pubDate>Sun, 22 Nov 2026 00:01:00 +0100</pubDate>
-      
-      <guid>https://miroadamy.com/tags/ai/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>Tools</title>
       <link>https://miroadamy.com/tags/tools/</link>
       <pubDate>Sun, 22 Nov 2026 00:01:00 +0100</pubDate>
       
       <guid>https://miroadamy.com/tags/tools/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Wikipedia</title>
-      <link>https://miroadamy.com/tags/wikipedia/</link>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://miroadamy.com/tags/wikipedia/</guid>
       <description></description>
       
     </item>
@@ -375,16 +395,6 @@
       <pubDate>Sat, 03 Oct 2026 00:00:00 +0200</pubDate>
       
       <guid>https://miroadamy.com/tags/icloud/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Wikimedia</title>
-      <link>https://miroadamy.com/tags/wikimedia/</link>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://miroadamy.com/tags/wikimedia/</guid>
       <description></description>
       
     </item>
@@ -640,7 +650,7 @@
     </item>
     
     <item>
-      <title>Api</title>
+      <title>API</title>
       <link>https://miroadamy.com/tags/api/</link>
       <pubDate>Thu, 18 Feb 2021 13:00:00 +0800</pubDate>
       
@@ -760,7 +770,7 @@
     </item>
     
     <item>
-      <title>IaaC</title>
+      <title>Iaac</title>
       <link>https://miroadamy.com/tags/iaac/</link>
       <pubDate>Mon, 10 Aug 2020 13:00:00 +0800</pubDate>
       
